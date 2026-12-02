@@ -47,5 +47,32 @@ telegram 선택 -> y -> 2-> telegram에서 "BotFather" 추가 -< [open]버튼 �
 
 
 
+--- 11.30 pytorch 세팅 ---
+wsl -l -v
+wsl --install Ubuntu-24.04 --name torch2611
+
+# 이름 변경, 패스워드 설정
+
+cd ~
+
+sudo apt update
+sudo apt upgrade -y
+sudo apt install -y wget curl git build-essential
+
+-- 미니콘다 다운로드 
+-> linux installer -> wget으로 다운로드
+miniconda 다운로드 설정 마지막에 
+proceeed with initialization 만 no
+
+source ~/.bashrc
+
+sudo apt install nvidia-cuda-toolkit
+conda create -n torch215 python==3.11 -y
+
+# CondaToSNonInteractiveError: Terms of Service have not been accepted for the following channels. Please accept or remove them before proceeding: 
+conda tos accept
+# 후에 다시 환경설치
+
+
 
 
